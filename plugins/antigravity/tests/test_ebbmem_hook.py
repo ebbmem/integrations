@@ -530,7 +530,8 @@ def test_stop_extracts_antigravity_transcript_avoids_loops_and_redacts(
         assert "INJECTED_LOOP_SENTINEL_DO_NOT_RECAPTURE" not in content
         assert "ECHOED_SENTINEL" not in content
         assert call["arguments"]["tier"] == "episodic"
-        assert call["arguments"]["session_id"] == "conv-nebula"
+        assert "session_id" not in call["arguments"]
+        assert call["arguments"]["metadata"]["conversation_id"] == "conv-nebula"
         assert call["arguments"]["idempotency_key"].startswith("agy-hook-")
         assert state.headers[0]["x-api-key"] == "ebb_write_inbox_token_999"
         assert state.headers[0]["x-ebb-namespace"] == "acme:u:inbox"

@@ -521,9 +521,12 @@ def handle_stop(
             {
                 "content": summary,
                 "tier": "episodic",
-                "session_id": session_id,
                 "idempotency_key": idem_key,
                 "tags": ["agy-hook", "session-summary"],
+                "metadata": {
+                    "conversation_id": session_id,
+                    "hook_source": "antigravity",
+                },
             },
             namespace=cfg.inbox_namespace,
             auth_header=cfg.auth_header,
