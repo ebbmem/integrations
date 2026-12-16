@@ -17,6 +17,7 @@ CANONICAL_AND_WRAPPERS = [
     INSTRUCTIONS_DIR / "cursor" / "ebbmem.mdc",
     INSTRUCTIONS_DIR / "openclaw" / "SKILL.md",
     INSTRUCTIONS_DIR / "claude-code" / "SKILL.md",
+    INSTRUCTIONS_DIR / "antigravity" / "SKILL.md",
 ]
 
 
@@ -44,6 +45,7 @@ def test_core_instruction_is_concise() -> None:
         (INSTRUCTIONS_DIR / "cursor" / "ebbmem.mdc", ("description", "alwaysApply")),
         (INSTRUCTIONS_DIR / "openclaw" / "SKILL.md", ("name", "description")),
         (INSTRUCTIONS_DIR / "claude-code" / "SKILL.md", ("name", "description")),
+        (INSTRUCTIONS_DIR / "antigravity" / "SKILL.md", ("name", "description")),
     ],
 )
 def test_wrapper_frontmatter(path: Path, required_keys: tuple[str, ...]) -> None:
