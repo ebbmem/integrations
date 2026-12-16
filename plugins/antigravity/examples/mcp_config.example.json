@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ebbmem": {
+      "serverUrl": "http://127.0.0.1:8320/mcp/core",
+      "headers": {
+        "X-API-Key": "REPLACE_WITH_YOUR_API_KEY",
+        "X-Ebb-Namespace": "acme:u:default"
+      },
+      "disabled": false
+    }
+  }
+}

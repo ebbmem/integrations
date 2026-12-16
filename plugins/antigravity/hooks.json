@@ -1,0 +1,18 @@
+{
+  "ebbmem-memory": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 \"scripts/ebbmem_hook.py\" session-start || python \"scripts/ebbmem_hook.py\" session-start",
+        "timeout": 10
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 \"scripts/ebbmem_hook.py\" stop || python \"scripts/ebbmem_hook.py\" stop",
+        "timeout": 10
+      }
+    ]
+  }
+}

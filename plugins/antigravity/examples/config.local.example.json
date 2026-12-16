@@ -1,0 +1,17 @@
+{
+  "mcp_url": "http://127.0.0.1:8320/mcp/core",
+  "read_namespace": "acme:u:default",
+  "read_token_file": "~/.config/ebbmem/read.token",
+  "inbox_namespace": "acme:u:inbox",
+  "write_token_file": "~/.config/ebbmem/write.token",
+  "auth_header": "x-api-key",
+  "auto_recall": true,
+  "auto_remember": true,
+  "remember_dry_run": false,
+  "max_recall_items": 5,
+  "max_recall_item_chars": 400,
+  "max_recall_total_chars": 2400,
+  "max_capture_chars": 4000,
+  "timeout_seconds": 3.0,
+  "log_file": ""
+}

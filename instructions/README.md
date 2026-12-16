@@ -20,3 +20,4 @@ Unlike static vector stores, EbbMem models cognitive decay and reinforcement:
 | `cursor/ebbmem.mdc` | Cursor | Copy to `.cursor/rules/ebbmem.mdc` |
 | `openclaw/SKILL.md` | OpenClaw (`memory_search` / `memory_get`) | Install as an OpenClaw skill |
 | `claude-code/SKILL.md` | Claude Code (`/mcp`) | Place under `.claude/skills/ebbmem/SKILL.md` |
+| `antigravity/SKILL.md` | Google Antigravity CLI (`agy`) | Bundled in `plugins/antigravity/skills/ebbmem-memory/SKILL.md` |

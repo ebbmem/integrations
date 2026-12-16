@@ -1,0 +1,27 @@
+{
+  "name": "ebbmem",
+  "displayName": "EbbMem Cognitive Memory",
+  "version": "0.1.0",
+  "description": "EbbMem cognitive memory plugin for Google Antigravity CLI (agy): memory discipline skill and rules, plus zero-telemetry SessionStart auto-recall and Stop inbox-only auto-remember hooks.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Recall prior architecture decisions and conventions for this project",
+    "Check EbbMem memory status and summarize active project context",
+    "Remember our agreed convention for testing without storing any secrets"
+  ],
+  "author": {
+    "name": "EbbMem",
+    "url": "https://ebbmem.ai"
+  },
+  "homepage": "https://ebbmem.ai",
+  "repository": "https://github.com/ebbmem/integrations",
+  "license": "Apache-2.0",
+  "keywords": [
+    "memory",
+    "cognitive-memory",
+    "mcp",
+    "ebbmem",
+    "reinforcement",
+    "antigravity"
+  ]
+}

@@ -14,7 +14,7 @@ This file defines repository-wide contributor guardrails for coding agents worki
 | `packages/langgraph-python/` | `ebbmem-langgraph` (`BaseStore`, LangChain `create_agent` middleware, LangMem tools) |
 | `packages/openai-agents-python/` | `ebbmem-openai-agents` (`Session`, function tools, MCP server helpers) |
 | `packages/ai-sdk/` | `@ebbmem/ai-sdk` (Vercel AI SDK v7+ tools and `wrapLanguageModel` middleware) |
-| `plugins/{claude-code,cursor,openclaw,open-webui}/` | Host plugin bundles and Open WebUI Filter Function |
+| `plugins/{antigravity,claude-code,cursor,openclaw,open-webui}/` | Host plugin bundles and Open WebUI Filter Function |
 | `configs/copilot/`, `registry/`, `docs/` | VS Code / Copilot MCP snippets, Official MCP Registry `server.json`, host/recipe guides |
 
 ## Mandatory IC-1 Cognitive & Security Invariants
@@ -41,7 +41,7 @@ Every core module, adapter, middleware, plugin, and mock endpoint must preserve 
 
 - **1,000-line file cap at every commit**: Keep every added or modified source and test file `<= 1,000` lines at **every commit** in `origin/main..HEAD` (not only at `HEAD`). Split large modules cleanly behind backward-compatible re-export facades.
 - **Compatibility matrix**: Never hand-edit between `<!-- BEGIN_COMPAT_TABLE -->` and `<!-- END_COMPAT_TABLE -->` in `docs/integrations/README.md`. Update `conformance/scripts/compat_manifest.json`, keep `conformance/ts/src/badges.ts` and `conformance/scripts/generate_compat_table.py` badge rules identical, and verify `python conformance/scripts/generate_compat_table.py --check` exits `0`.
-- **Instruction pack parity**: Keep `instructions/` wrappers and bundled plugin skills/rules (`plugins/openclaw/skills/ebbmem-memory/SKILL.md`, `plugins/claude-code/skills/ebbmem-memory/SKILL.md`, `plugins/cursor/rules/ebbmem.mdc`) synchronized and verified with `pytest -v conformance/tests/test_instructions_pack.py`.
+- **Instruction pack parity**: Keep `instructions/` wrappers and bundled plugin skills/rules (`plugins/antigravity/skills/ebbmem-memory/SKILL.md`, `plugins/openclaw/skills/ebbmem-memory/SKILL.md`, `plugins/claude-code/skills/ebbmem-memory/SKILL.md`, `plugins/cursor/rules/ebbmem.mdc`) synchronized and verified with `pytest -v conformance/tests/test_instructions_pack.py`.
 - **Commit hygiene**: Use Conventional Commits with DCO sign-off (`git commit -s`).
 
 ## Specialized Repo Skills
